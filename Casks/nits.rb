@@ -1,6 +1,6 @@
 cask "nits" do
-  version "0.25.0"
-  sha256 "1a2a65061bb2a8955ea44458b3be325c867dd9dd1ea2aa341426f63c221cc455"
+  version "0.25.1"
+  sha256 "8f7ee3d1cc1435833f06ff75280f378fb2b70dafa2ef98482947e4c143bcf353"
 
   url "https://github.com/ghotriw/nits/releases/download/v#{version}/Nits-#{version}-macos-arm64.zip"
   name "Nits"
