@@ -29,6 +29,7 @@ jobs:
             "nits|ghotriw/nits|Nits-VERSION-macos-arm64.zip"
             "browserpick|ghotriw/browser-pick|BrowserPick.zip"
             "kawa-modern|ghotriw/kawa-modern|Kawa-Modern.zip"
+            "koro|ghotriw/koro|Koro-VERSION-macos.zip"
           )
           for app in "${apps[@]}"; do
             IFS='|' read -r cask repo pattern <<< "$app"
