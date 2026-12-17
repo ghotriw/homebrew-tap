@@ -1,6 +1,6 @@
 cask "koro" do
-  version "1.0.0"
-  sha256 "800f09913664c417d4b500fd1e9f56253acf6a46649d46bc02ee73060f60e596"
+  version "1.1.0"
+  sha256 "ab6b2247eb304c902f3d67a827216685c486407e89b00e4a25a576a0373f45a0"
 
   url "https://github.com/ghotriw/koro/releases/download/v#{version}/Koro-#{version}-macos.zip"
   name "Koro"
